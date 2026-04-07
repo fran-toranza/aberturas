@@ -1,0 +1,24 @@
+{
+  "name": "aberturas",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "keywords": [
+    "presupuestos",
+    "aberturas",
+    "react",
+    "node"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Aplicacion web para presupuestacion automatica de aberturas de aluminio.",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
